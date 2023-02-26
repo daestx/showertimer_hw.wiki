@@ -46,8 +46,15 @@ The Melexis low power MLX90248 Hall sensor is normally applied for battery power
 The Hall sensor is located on the back of the PCB so that it is as close as possible to the fitting
 
 ### Wakeup interrupt
-Most of the time the circuit is operated in sleep mode. However, when the shower is used, the microcontroller should wake up. For this the external interrupt EXTI14 must be set to gnd for a short time.
+Most of the time the circuit is operated in sleep mode. However, when the shower is used, the microcontroller should wake up. For this, the external interrupt EXTI14 must be set to GND for a short time.
 This signal is generated from the hall sensor output. As soon as a magnetic field is detected and the output of the Hall sensor switches, a pulse is generated with the rising edge via the RC network, which is applied to the input of an inverting Schmitt trigger. As soon as its threshold value is reached, the Schmitt trigger switches its output signal to low. This is then also applied to the EXTI14 input and the microcontroller wakes up.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/93374366/221407614-078cebb2-1396-4774-a08c-064509510aab.png" width="700"/>
+</p>
+
+
+
 
 ## current consumption
 
