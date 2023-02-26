@@ -11,7 +11,9 @@ The ShowerTimer is divided into two projects with separate repositories, one for
 <img src="https://user-images.githubusercontent.com/93374366/221401998-1479e5f6-8c01-425c-9bca-1f3605824cf6.png" width="250"/>
 </p>
 
-The principle of operation of the shower timer is based on the measurement of the water flow through the shower hose. A tap extension is used for this purpose. Inside the extension is a 3D printout shown above. When water flows through this extension, the propeller (shown in light green in the picture) is set in rotation. 3 Neodymium magnets (diameter 3mm) are located on both sides of the propeller shaft at the top.
+The principle of operation of the shower timer is based on the measurement of the water flow through the shower hose. The aim is to make the user aware when he showers for too long. The shower time is displayed via an RGB LED. Depending on the length of the shower, the color of the display changes from green to blue to red.
+
+A tap extension is used for this purpose. Inside the extension is a 3D printout shown above. When water flows through this extension, the propeller (shown in light green in the picture) is set in rotation. 3 Neodymium magnets (diameter 3mm) are located on both sides of the propeller shaft at the top.
 
 Therefore, the magnets are also moved. Outside the extension, a magnetic field can then be measured by a Hall sensor.
 
@@ -25,5 +27,11 @@ On the following photo you can see the first prototype for testing the principle
 <img src="https://user-images.githubusercontent.com/93374366/221402949-707b7b58-005c-4461-a31e-eb091022541e.png" />
 </p>
 
-The fitting is installed as an extension in the water inlet. It should point vertically downwards. The prototype shown here is cut open at the side to allow measurements to be taken on the PCB. On the lower side there is a ring-shaped lid (not mounted here in the prototype), which seals the compartment in which the hardware is located, as well as the battery compartment.
+The fitting is installed as an extension in the water inlet. It should point vertically downwards. The prototype shown here is cut open at the side to allow measurements to be taken on the PCB. On the lower side there is a ring-shaped lid (not mounted here in the prototype), which seals the compartment in which the hardware is located, as well as the battery compartment. The battery compartment is located opposite the PCB. It contains a battery holder that accepts a 3V button cell type CR2032.
+
+## Schematic and Layout
+
+
+## current consumption
+
 
