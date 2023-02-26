@@ -34,6 +34,15 @@ The aim of the circuit is to provide a battery-powered hardware that can be oper
 
 In addition, the selection of the low power components used is very important. Last but not least, the circuit board must be as small as possible so that the housing does not become so large. For this reason there are only SMD components on the PCB. Finally, it should be possible to manufacture the PCB in manual assembly.
 
+### Microcontroller
+The low power microcontroller used for the circuit is a STM32L021D4. This is a 32-bit ARM based Cortex-M0 with 16KB Flash and 2KB SRAM.  Its TSSOP14 housing is the smallest of this series. In the project the microcontroller uses its internal RC oscillator. Therefore no further external circuitry is necessary
+
+### Indicators
+The three signals for the RGB connections of the LEDs are switched via mosfets. Each GPIO pin of the controller switches the gate voltage of the N-channel FET.
+
+### Magnetic Field sensor
+The Melexis MLX90248 Hall sensor is normally used for battery powered applications. For example, it can be used to detect if the tablet case is closed. Inside the case there is a magnet whose field detects the tablet when the case is closed.This Hall sensor is used similar to a switch. Above a certain threshold, the magnetic field is detected as present. The output signal from the Hall sensor is read directly via an ADC input on the microcontroller.
+
 ## current consumption
 
 
