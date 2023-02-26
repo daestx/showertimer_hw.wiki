@@ -1,9 +1,29 @@
-Welcome to the showertimer_hw wiki!
+# Welcome to the showertimer_hw wiki!
 
 The ShowerTimer is divided into two projects with separate repositories, one for the hardware and one for the software. Both projects have separate wiki pages that refer to their own project context. However, there is certainly some overlap of information.
 
 [Hardware Wiki](https://github.com/daestx/showertimer_hw/wiki/_new)   
 [Software Wiki](https://github.com/daestx/showertimer/wiki)
 
+## Principle
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/93374366/221401998-1479e5f6-8c01-425c-9bca-1f3605824cf6.png" width="250"/>
+</p>
+
+The principle of operation of the shower timer is based on the measurement of the water flow through the shower hose. A tap extension is used for this purpose. Inside the extension is a 3D printout shown above. When water flows through this extension, the propeller (shown in light green in the picture) is set in rotation. 3 Neodymium magnets (diameter 3mm) are located on both sides of the propeller shaft at the top.
+
+Therefore, the magnets are also moved. Outside the extension, a magnetic field can then be measured by a Hall sensor.
+
+Another sensor measures the temperature on the outside of the extension. This allows the water temperature to be determined.
+
+It is important to choose the extension from a thermally conductive, non-magnetic material. A brass fitting is used.
+
+## Mechanical construction
+On the following photo you can see the first prototype for testing the principle of operation.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/93374366/221402949-707b7b58-005c-4461-a31e-eb091022541e.png" />
+</p>
+
+The fitting is installed as an extension in the water inlet. It should point vertically downwards. The prototype shown here is cut open at the side to allow measurements to be taken on the PCB. On the lower side there is a ring-shaped lid (not mounted here in the prototype), which seals the compartment in which the hardware is located, as well as the battery compartment.
 
