@@ -41,7 +41,13 @@ The low power microcontroller used for the circuit is a STM32L021D4. This is a 3
 The three signals for the RGB connections of the LEDs are switched via mosfets. Each GPIO pin of the controller switches the gate voltage of the N-channel FET.
 
 ### Magnetic Field sensor
-The Melexis MLX90248 Hall sensor is normally used for battery powered applications. For example, it can be used to detect if the tablet case is closed. Inside the case there is a magnet whose field detects the tablet when the case is closed.This Hall sensor is used similar to a switch. Above a certain threshold, the magnetic field is detected as present. The output signal from the Hall sensor is read directly via an ADC input on the microcontroller.
+The Melexis low power MLX90248 Hall sensor is normally applied for battery powered applications. For example, it can be used to detect if the tablet case is closed. Inside the case there is a magnet whose field detects the tablet when the cover is closed.This Hall sensor is used similar to a switch. Above a certain threshold, the magnetic field is detected as present. The output signal from the Hall sensor is read directly via an ADC input on the microcontroller.
+
+The Hall sensor is located on the back of the PCB so that it is as close as possible to the fitting
+
+### Wakeup interrupt
+Most of the time the circuit is operated in sleep mode. However, when the shower is used, the microcontroller should wake up. For this the external interrupt EXTI14 must be set to gnd for a short time.
+This signal is generated from the hall sensor output. As soon as a magnetic field is detected and the output of the Hall sensor switches, a pulse is generated with the rising edge via the RC network, which is applied to the input of an inverting Schmitt trigger. As soon as its threshold value is reached, the Schmitt trigger switches its output signal to low. This is then also applied to the EXTI14 input and the microcontroller wakes up.
 
 ## current consumption
 
