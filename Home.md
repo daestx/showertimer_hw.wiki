@@ -57,7 +57,7 @@ This signal is generated from the hall sensor output. As soon as a magnetic fiel
 Texas Instruments LM94021 is a multi-gain analog temperature sensor that operates at a supply voltage as low as 1.5V. While operating over the wide temperature range of −50°C to +150°C, the LM94021 delivers an output voltage that is inversely proportional to measured temperature. With the current gin selection GS1 = GS2 = GND, the sensor shall operate within a temperature range from 0°C to +50°C and VDD = 1.5V to 5.5V. The output signal from the temperature sensor is read directly via an ADC input on the microcontroller.
 
 
-## current consumption
+## Current consumption
 The sleep current has been measured with a [tinyCurrent](https://github.com/nfhw/tinycurrent) device. An initial measurement showed that the current consumption in sleep mode was 13 micro amps. With a battery capacity of about 230 mAh, the shower timer could be operated for about 2 years, in sleep mode, at best.Thus, the service life depends decisively on how often and how long the shower is operated. further measurements will follow in order to be able to give a better estimate of the battery life time.
 
 
