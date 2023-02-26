@@ -53,7 +53,7 @@ This signal is generated from the hall sensor output. As soon as a magnetic fiel
 <img src="https://user-images.githubusercontent.com/93374366/221407614-078cebb2-1396-4774-a08c-064509510aab.png" width="700"/>
 </p>
 
-### Wakeup interrupt
+### Temperature sensor
 Texas Instruments LM94021 is a multi-gain analog temperature sensor that operates at a supply voltage as low as 1.5V. While operating over the wide temperature range of −50°C to +150°C, the LM94021 delivers an output voltage that is inversely proportional to measured temperature. With the current gin selection GS1 = GS2 = GND, the sensor shall operate within a temperature range from 0°C to +50°C and VDD = 1.5V to 5.5V. The output signal from the temperature sensor is read directly via an ADC input on the microcontroller.
 
 
