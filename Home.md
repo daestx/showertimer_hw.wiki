@@ -30,7 +30,9 @@ On the following photo you can see the first prototype for testing the principle
 The fitting is installed as an extension in the water inlet. It should point vertically downwards. The prototype shown here is cut open at the side to allow measurements to be taken on the PCB. On the lower side there is a ring-shaped lid (not mounted here in the prototype), which seals the compartment in which the hardware is located, as well as the battery compartment. The battery compartment is located opposite the PCB. It contains a battery holder that accepts a 3V button cell type CR2032.
 
 ## Schematic and Layout
+The aim of the circuit is to provide a battery-powered hardware that can be operated for as long as possible. Therefore, care must be taken to put the circuit into a sleep mode with the lowest possible current consumption as soon as the shower is switched off.
 
+In addition, the selection of the low power components used is very important. Last but not least, the circuit board must be as small as possible so that the housing does not become so large. For this reason there are only SMD components on the PCB. Finally, it should be possible to manufacture the PCB in manual assembly.
 
 ## current consumption
 
