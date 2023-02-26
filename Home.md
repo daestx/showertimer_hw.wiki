@@ -58,7 +58,7 @@ Texas Instruments LM94021 is a multi-gain analog temperature sensor that operate
 
 
 ## current consumption
-The sleep current has been measured with a [tinyCurrent](https://github.com/nfhw/tinycurrent) device. An initial measurement showed that the current consumption in sleep mode was 13 micro amps. With a battery capacity of about 230 mAh, the shower timer could be operated for about 2 years at best.Thus, the service life depends decisively on how often and how long the shower is operated. further measurements will follow in order to be able to give a better estimate of the battery life time.
+The sleep current has been measured with a [tinyCurrent](https://github.com/nfhw/tinycurrent) device. An initial measurement showed that the current consumption in sleep mode was 13 micro amps. With a battery capacity of about 230 mAh, the shower timer could be operated for about 2 years, in sleep mode, at best.Thus, the service life depends decisively on how often and how long the shower is operated. further measurements will follow in order to be able to give a better estimate of the battery life time.
 
 
 
